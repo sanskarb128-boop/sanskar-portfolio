@@ -37,6 +37,15 @@ const technologies = [
 const projects = [
   {
     number: "01",
+    name: "Doctly-AI",
+    category: "SMART INDIA HACKATHON 2025",
+    description:
+      "An AI-powered preventive healthcare awareness platform designed for rural and urban communities. It provides multilinguel healthcare information and AI- assisted interactions to make health awareness accessible to all.",
+    stack: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB"],
+    icon: Sparkles,
+  },
+  {
+    number: "02",
     name: "AI INTERVIEW COACH",
     category: "AI / FULL STACK",
     description:
@@ -47,7 +56,7 @@ const projects = [
     live: "https://ai-coach-one-ebon.vercel.app/",
   },
   {
-    number: "02",
+    number: "03",
     name: "NETFLIMIX",
     category: "FRONTEND DEVELOPMENT",
     description:
@@ -69,7 +78,7 @@ const projects = [
     live: "https://sanskarb128-boop-weather-app.vercel.app/",
   },
   {
-    number: "03",
+    number: "05",
     name: "AUTONOMUS ROVER",
     category: "ROBOTICS / EMBEDDED",
     description:
@@ -161,14 +170,16 @@ export default function Home() {
 
             <h2 className="mt-8 text-xl font-medium text-zinc-300 sm:text-2xl">
               Full-Stack Developer
-              <span className="text-orange-400"> & </span>
+              <span className="text-orange-400"> | </span>
               Software Engineer.
             </h2>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-zinc-400">
-              I build modern web applications, explore AI-powered solutions,
-              and connect software with hardware. Turning ideas into
-              meaningful digital experiences.
+               I'm a Full-Stack Developer with a background in Robotics and
+               Automation Engineering. My team secured First Runner-Up at
+               the Smart India Hackathon 2025 National Finals. I enjoy
+               building modern web applications, AI-powered solutions,
+               and tech nology that solves real-world problems.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
@@ -309,27 +320,35 @@ export default function Home() {
 
             <div className="space-y-5 text-base leading-8 text-zinc-400">
               <p>
-                I&apos;m Sanskar Bhatt, a developer with a background in Robotics
-                and Automation Engineering and a strong interest in software
-                development.
+                I'm Sanskar Bhatt, a developer with a background in
+                Robotics and Automation Engineering and a strong interest
+                in full-stack development, AI, and software engineering.
               </p>
+
               <p>
-                My experience spans full-stack web development, AI
-                integrations, and embedded systems. I enjoy solving practical
-                problems and building applications that combine functionality
-                with thoughtful design.
+                One of my proudest achievements was being part of the
+                team that secured First Runner-Up at the Smart India
+                Hackathon 2025 National Finals. We developed a
+                multilingual healthcare awareness platform designed
+                to make healthcare information more accessible to
+                rural and urban communities. I contributed as a
+                frontend developer and team member.
               </p>
-              <p>
-                Currently, I&apos;m focused on growing as a full-stack developer
-                and exploring modern technologies to build better products.
-              </p>
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 font-semibold text-orange-400 hover:text-orange-300"
-              >
-                Let&apos;s work together <ArrowUpRight size={17} />
-              </a>
-            </div>
+
+            <p>
+              Beyond hackathons, I've built projects involving
+              full-stack web development, AI integrations, and
+              embedded systems. I'm continuously learning and
+              exploring technologies to build practical solutions.
+            </p>
+
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2 font-semibold text-lime-400 hover:text-orange-300"
+            >
+              Let's work together <ArrowUpRight size={17} />
+            </a>
+          </div>
           </div>
         </div>
       </section>
