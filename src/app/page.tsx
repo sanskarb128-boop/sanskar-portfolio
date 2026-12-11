@@ -113,7 +113,7 @@ const socials = [
   },
   {
     name: "Resume",
-    href: "/Sanskar-Bhatt-Resume.pdf",
+    href: "/SanskarResume.pdf",
     icon: FileDown,
   }
 ];
