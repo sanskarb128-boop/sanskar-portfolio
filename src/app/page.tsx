@@ -201,8 +201,8 @@ export default function Home() {
                 Get In Touch <ArrowRight size={17} />
               </a>
               <a
-                href="/Sanskar-Bhatt-Resume.pdf"
-                download="Sanskar-Bhatt-Resume.pdf"
+                href="/SanskarResume.pdf"
+                download="SanskarResume.pdf"
                 className="inline-flex items-center gap-3 rounded-full border border-white/15 px-7 py-4 text-sm font-semibold text-white transition hover:border-orange-400 hover:text-orange-400"
               >
                 <FileDown size={17} />
