@@ -344,7 +344,7 @@ export default function Home() {
 
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 font-semibold text-lime-400 hover:text-orange-300"
+              className="inline-flex items-center gap-2 font-semibold text-orange-400 hover:text-orange-300"
             >
               Let's work together <ArrowUpRight size={17} />
             </a>
