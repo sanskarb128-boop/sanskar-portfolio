@@ -113,7 +113,7 @@ const socials = [
   },
   {
     name: "Resume",
-    href: "https://drive.google.com/file/d/1Z5AJHVjNYKviJ1Jd-y7wBwSaBi56pTmA/view?usp=sharing",
+    href: "/Sanskar-Bhatt-Resume.pdf",
     icon: FileDown,
   }
 ];
